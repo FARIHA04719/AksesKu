@@ -1,0 +1,31 @@
+### Uji manual dengan ekstensi "REST Client" di VS Code (klik "Send Request")
+@base = http://localhost:3000/api
+
+### Cek server dan database
+GET {{base}}/health
+
+### Masuk sebagai admin (salin nilai "token" dari hasilnya ke variabel @token di bawah)
+POST {{base}}/login
+Content-Type: application/json
+
+{ "identifier": "admin@aksesku.test", "password": "admin12345" }
+
+@token = tempel-token-di-sini
+
+### Daftar tempat (filter kebutuhan tunanetra)
+GET {{base}}/places?need=blind
+
+### Detail tempat
+GET {{base}}/places/2
+
+### Antrean verifikasi admin
+GET {{base}}/admin/pending
+Authorization: Bearer {{token}}
+
+### Setujui fasilitas (ganti angka 1 sesuai id di antrean)
+PUT {{base}}/admin/facilities/1/verify
+Authorization: Bearer {{token}}
+
+### Statistik admin
+GET {{base}}/admin/stats
+Authorization: Bearer {{token}}
