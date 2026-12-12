@@ -7,7 +7,7 @@ REST API untuk aplikasi Flutter AksesKu. Database dikelola dengan **PostgreSQL**
 1. Pasang PostgreSQL (installer resmi sudah menyertakan pgAdmin 4). Catat **kata sandi** untuk user `postgres` yang kamu isi saat instalasi, dan **port** (biasanya 5432).
 2. Pasang Node.js 18 atau lebih baru (`node -v`).
 3. Buka pgAdmin 4, masukkan kata sandi master, lalu klik server **PostgreSQL** di panel kiri dan masukkan kata sandi `postgres`.
-4. (Opsional) Buat database lewat pgAdmin: klik kanan **Databases** -> **Create** -> **Database...**, isi nama `aksesku`, **Save**. Kalau dilewati, skrip di langkah 3 membuatnya otomatis.
+4. Buat database lewat pgAdmin (wajib): klik kanan **Databases** -> **Create** -> **Database...**, isi nama `aksesku`, **Save**. 
 
 ## 2. Jalankan backend
 
