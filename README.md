@@ -72,4 +72,4 @@ Emulator Android memakai alamat `10.0.2.2` secara otomatis. Untuk alamat lain:
 
 ## Pengembang
 
-<Fariha Zain> (<24051214192>)
+(<Fariha Zain>) (<24051214192>)
